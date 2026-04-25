@@ -6,6 +6,12 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+
+  experimental: {
+    fontLoaders: [
+      { loader: 'next/font/local', options: { adjustFontFallback: true } }
+    ],
+  }
  
 }
 

@@ -1,10 +1,11 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Vazirmatn } from 'next/font/google'
+import Vazirmatn from 'next/font/local';
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 
 const vazirmatn = Vazirmatn({
+  src: '../public/fonts/Vazirmatn-Regular.ttf',
   subsets: ["arabic"],
   display: "swap",
 })
